@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort the Objects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <h1>🧺 Sort the Objects</h1>
+    <p class="subtitle">Look at the object and find its group!</p>
+
+    <div class="top-bar">
+        <span id="level">Level 1</span>
+        <span id="progress">Question 1 of 4</span>
+        <button id="muteBtn" onclick="toggleMute()">🔊 Mute</button>
+    </div>
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <h2 id="instruction">Which group does this belong to?</h2>
+
+    <div id="objectBox" class="object-box"></div>
+
+    <button class="listen-btn" onclick="repeatQuestion()">
+        🔊 Listen Again
+    </button>
+
+    <div id="options" class="options"></div>
+
+    <p id="message">Choose the correct group!</p>
+
+    <button id="nextBtn" onclick="nextQuestion()" disabled>
+        Next Question ➜
+    </button>
+
+    <h3 id="score">Score: 0</h3>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
